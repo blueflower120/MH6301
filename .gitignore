@@ -1,0 +1,73 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and local runtime files
+*.log
+*.tmp
+*.temp
+
+# Local environment/config files
+.env
+.env.*
+!.env.example
+
+# Generated model/index caches
+tfidf_cache/
+whoosh_index/
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large raw datasets
+Dataset/
+
+# Generated/intermediate dataset files
+Dataset_Analysis/Data_Sampling/philadelphia_businesses.json
+Dataset_Analysis/Data_Sampling/philadelphia_reviews.json
+Development_of_a_Search_Engine/business_documents.jsonl
+
+# Generated analysis/output files
+Application_Complaint_Sentence_Extractor/complaint_sentences.json
+Application_Complaint_Sentence_Extractor/complaint_summary.json
+Dataset_Analysis/Data_Sampling/sampling_summary.json
+Dataset_Analysis/Tokenization_and_Stemming/B1_reviews.json
+Dataset_Analysis/Tokenization_and_Stemming/selected_business.json
+Dataset_Analysis/Tokenization_and_Stemming/word_frequency_summary.json
+Development_of_a_Search_Engine/index_summary.json
+FAQ_Generation_Based_on_Reviews/business_reviews.json
+FAQ_Generation_Based_on_Reviews/faq_output.json
+FAQ_Generation_Based_on_Reviews/selected_business.json
